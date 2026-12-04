@@ -17,7 +17,7 @@ const TERMS = [
   'javascript',
   'typescript',
   'node.js',
-  'python',
+  'golang',
   'react',
   'next.js',
   'react router v7',
